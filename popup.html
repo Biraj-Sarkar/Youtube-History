@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="popup.css">
+  <title>YouTube History Filter</title>
+</head>
+<body>
+  <div class="container">
+    <h2>📺 YouTube History Filter</h2>
+    
+    <!-- Date Filter -->
+    <div class="filter-group">
+      <label>Date:</label>
+      <select id="dateFilter">
+        <option value="all">All Time</option>
+        <option value="today">Today</option>
+        <option value="week">This Week</option>
+        <option value="month">This Month</option>
+      </select>
+    </div>
+
+    <!-- Video Type Filter -->
+    <div class="filter-group">
+      <label>Video Type:</label>
+      <div class="radio-group">
+        <label><input type="radio" name="videoType" value="all" checked> All</label>
+        <label><input type="radio" name="videoType" value="long"> Long Videos</label>
+        <label><input type="radio" name="videoType" value="shorts"> Shorts</label>
+      </div>
+    </div>
+
+    <button id="applyFilter" class="apply-btn">Apply Filter</button>
+    <button id="clearFilter" class="clear-btn">Clear Filters</button>
+
+    <!-- Stats -->
+    <div class="stats">
+      <div>Total: <span id="totalCount">0</span></div>
+      <div>Long: <span id="longCount">0</span></div>
+      <div>Shorts: <span id="shortsCount">0</span></div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
